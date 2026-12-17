@@ -18,10 +18,6 @@ Versions
   ```
   libraryDependencies += "com.gu.targeting-client" %% "client-play-json-v30" % "[maven version number]"
   ```
-* Play **2.8** : use [![client-play-json-v28 Scala version support](https://index.scala-lang.org/guardian/targeting-client/client-play-json-v28/latest-by-scala-version.svg?platform=jvm)](https://index.scala-lang.org/guardian/targeting-client/client-play-json-v28)
-  ```
-  libraryDependencies += "com.gu.targeting-client" %% "client-play-json-v28" % "[maven version number]"
-  ```
 
 # Adding a new Campaign Type
 
